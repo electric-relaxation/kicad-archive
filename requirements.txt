@@ -1,0 +1,7 @@
+# KiCad Project Archiver Requirements
+
+# Testing
+pytest>=7.0.0
+
+# Optional: wxPython for GUI (installed with KiCad)
+# wxPython>=4.2.0
