@@ -13,7 +13,7 @@ A KiCad plugin that creates standalone project archives with all dependencies (s
 
 ## Installation
 
-Copy this project to your KiCad scripting plugins directory. The minimal set of files needed are the src/ directory and __init__.py file.
+Copy this project to your KiCad scripting plugins directory. The minimal set of files needed are the src/ directory and \_\_init\_\_.py file.
 
 ```bash
 # macOS
